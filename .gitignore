@@ -1,0 +1,37 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datasets and extracted frames
+datasets/
+preprocessed_dataset/
+preprocessed_dataset_source_split/
+preprocessed_dataset_source_split_backup/
+
+# Model weights and checkpoints
+models/
+models_source_aware/
+*.pth
+*.pt
+*.onnx
+
+# Generated experiment results
+results/
+results_source_aware/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Extracted video frames
+frames/
+
+.venv/
